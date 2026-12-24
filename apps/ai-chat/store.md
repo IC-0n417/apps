@@ -1,3 +1,7 @@
+Category: Utilities
+Companion: Companion Needed
+Companion link: https://github.com/IC-0n417/cmf-ai-chat
+
 CMF AI Chat brings the power of DeepSeek to your CMF Watch Pro 2. Ask questions, explore ideas, and get answers without taking your phone out of your pocket.
 
 ## Features
